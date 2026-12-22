@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.9.1](https://github.com/youki-dev/youki/compare/v0.9.0...v0.9.1) - 2026-12-22
+
+### 🐛 Bug Fixes
+- fix(libcontainer): retry chdir to cwd after user setup on EACCES by @YORROY123 in https://github.com/youki-dev/youki/pull/4020
+
 ## [v0.9.0](https://github.com/youki-dev/youki/compare/v0.8.0...v0.9.0) - 2026-12-22
 
 ### 💥 Breaking Changes
